@@ -25,7 +25,8 @@ The dataset integrates three primary data components:
 **Total**: 14,789 firm-year observations across 5 industries
 
 ### Dataset Access
-The complete dataset is available at: [Google Drive Link](https://drive.google.com/drive/folders/1p314NhGGAX5tttvclkY6E7CmedQh1CAo?usp=sharing)
+
+To access the complete dataset, please visit [Corporate Default Prediction on Hugging Face](https://huggingface.co/datasets/DrewZhang/Corporate-Default-Prediction).
 
 ## 📝 Citation
 
